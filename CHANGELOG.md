@@ -1,9 +1,10 @@
 # Changelog
 
-## [3.7.9](https://github.com/woodpecker-ci/helm/releases/tag/3.7.9) - 2026-11-28
+## [3.7.9](https://github.com/woodpecker-ci/helm/releases/tag/3.7.9) - 2026-12-05
 
 ### 📦️ Dependency
 
+- Update docker.io/jauderho/prettier Docker tag to v3.10.2 [[#584](https://github.com/woodpecker-ci/helm/pull/584)]
 - Update docker.io/pipelinecomponents/yamllint Docker tag to v0.35.30 [[#583](https://github.com/woodpecker-ci/helm/pull/583)]
 - Update dependency helm-unittest/helm-unittest to v1.3.0 [[#581](https://github.com/woodpecker-ci/helm/pull/581)]
 
