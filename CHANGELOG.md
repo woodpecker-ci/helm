@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.7.9](https://github.com/woodpecker-ci/helm/releases/tag/3.7.9) - 2026-12-12
+
+### 📦️ Dependency
+
+- Update docker.io/woodpeckerci/plugin-ready-release-go Docker tag to v4.2.0 [[#591](https://github.com/woodpecker-ci/helm/pull/591)]
+- Update docker.io/alpine/helm Docker tag to v4.3.3 [[#590](https://github.com/woodpecker-ci/helm/pull/590)]
+- Update docker.io/jnorwood/helm-docs Docker tag to v1.15.1 [[#588](https://github.com/woodpecker-ci/helm/pull/588)]
+- Update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#587](https://github.com/woodpecker-ci/helm/pull/587)]
+- Update docker.io/woodpeckerci/plugin-ready-release-go Docker tag to v4.1.5 [[#586](https://github.com/woodpecker-ci/helm/pull/586)]
+- Update docker.io/pipelinecomponents/yamllint Docker tag to v0.35.31 [[#585](https://github.com/woodpecker-ci/helm/pull/585)]
+- Update docker.io/jauderho/prettier Docker tag to v3.10.2 [[#584](https://github.com/woodpecker-ci/helm/pull/584)]
+- Update docker.io/pipelinecomponents/yamllint Docker tag to v0.35.30 [[#583](https://github.com/woodpecker-ci/helm/pull/583)]
+- Update dependency helm-unittest/helm-unittest to v1.3.0 [[#581](https://github.com/woodpecker-ci/helm/pull/581)]
+
 ## [3.7.8](https://github.com/woodpecker-ci/helm/releases/tag/3.7.8) - 2026-11-26
 
 ### 📦️ Dependency
