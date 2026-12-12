@@ -23,6 +23,15 @@ In the following scenarios, you need to take additional action:
 
 <details>
 
+<summary>To 4.0.0</summary>
+
+- Rename `probes.liveness` to `livenessProbe` and `probes.readiness` to `readinessProbe`.
+- Probes are now opt-in and off by default; provide the full probe spec (e.g. `httpGet`, `periodSeconds`, `failureThreshold`).
+
+</details>
+
+<details>
+
 <summary>To 3.0.0</summary>
 
 See the [3.0.0 release notes](https://woodpecker-ci.org/migrations#300).
