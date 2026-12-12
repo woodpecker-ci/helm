@@ -16,6 +16,7 @@
 
 ### Misc
 
+- Add optional liveness and readiness probes to the agent chart [[#571](https://github.com/woodpecker-ci/helm/pull/571)]
 - Add pod labels and StatefulSet labels/annotations to the agent chart [[#570](https://github.com/woodpecker-ci/helm/pull/570)]
 
 ## [3.7.8](https://github.com/woodpecker-ci/helm/releases/tag/3.7.8) - 2026-11-26
