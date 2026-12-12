@@ -31,7 +31,7 @@ steps:
       - event: tag
 
   - name: release-chart-ghcr
-    image: docker.io/alpine/helm:4.3.2
+    image: docker.io/alpine/helm:4.3.3
     environment:
       GITHUB_TOKEN:
         from_secret: github_token
@@ -43,13 +43,13 @@ steps:
       - event: tag
 
   - name: update-readme
-    image: docker.io/jnorwood/helm-docs:v1.14.2
+    image: docker.io/jnorwood/helm-docs:v1.15.1
     commands:
       - helm-docs
       - cat charts/woodpecker/README.md
 
   - name: prettier
-    image: docker.io/jauderho/prettier:3.10.1
+    image: docker.io/jauderho/prettier:3.10.2
     commands:
       - prettier -w .
 
