@@ -103,6 +103,15 @@ agent:
   # -- Add pod annotations for the agent component
   podAnnotations: {}
 
+  # -- Add pod labels for the agent component
+  podLabels: {}
+
+  statefulSet:
+    # -- Add annotations to the agent StatefulSet
+    annotations: {}
+    # -- Add labels to the agent StatefulSet
+    labels: {}
+
   # -- Add pod security context
   podSecurityContext:
     {}
@@ -271,6 +280,9 @@ server:
   podAnnotations:
     {}
     # prometheus.io/scrape: "true"
+
+  # -- Add pod labels
+  podLabels: {}
 
   # -- Add pod security context
   podSecurityContext:
