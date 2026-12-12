@@ -136,6 +136,9 @@ podAnnotations:
   {}
   # prometheus.io/scrape: "true"
 
+# -- Add pod labels
+podLabels: {}
+
 # -- Add pod security context
 podSecurityContext:
   fsGroup: 1000
