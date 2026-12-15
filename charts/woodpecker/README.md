@@ -1,6 +1,6 @@
 # woodpecker
 
-![Version: 4.0.0](https://img.shields.io/badge/Version-4.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.21.0](https://img.shields.io/badge/AppVersion-3.21.0-informational?style=flat-square)
+![Version: 3.7.8](https://img.shields.io/badge/Version-3.7.8-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.21.0](https://img.shields.io/badge/AppVersion-3.21.0-informational?style=flat-square)
 
 **Source Code**: <https://github.com/woodpecker-ci/woodpecker>
 
@@ -17,8 +17,7 @@ helm repo add woodpecker https://woodpecker-ci.org/
 helm install woodpecker woodpecker/woodpecker
 ```
 
-**Note**: The `woodpecker/woodpecker` chart contains both the server and the agent.
-If you want to install only the server or agent you can use the [`woodpecker/server`](./charts/server/README.md) or [`woodpecker/agent`](./charts/server/README.md) charts respectively.
+**Note**: The `woodpecker` chart contains both the server and the agent. Enable or disable each component with the `server.enabled` and `agent.enabled` values.
 
 ### Backend Configuration
 
@@ -34,22 +33,13 @@ resource "helm_release" "woodpecker" {
   chart            = "woodpecker"
   repository       = "https://woodpecker-ci.org/"
   create_namespace = true # optional
-  version          = 4.0.0
+  version          = 3.7.8
   namespace        = "woodpecker"
   count            = 1 # optional
   timeout          = 90 # optional
 ```
 
 ## Upgrading
-
-<details>
-
-<summary>To 4.0.0</summary>
-
-- Rename `server.probes.liveness` to `server.livenessProbe` and `server.probes.readiness` to `server.readinessProbe`.
-- Probes are now opt-in and off by default; provide the full probe spec (e.g. `httpGet`, `periodSeconds`, `failureThreshold`).
-
-</details>
 
 <details>
 
@@ -73,7 +63,7 @@ See the [3.0.0 release notes](https://woodpecker-ci.org/migrations#300).
 | Repository | Name   | Version |
 | ---------- | ------ | ------- |
 |            | agent  | 2.0.1   |
-|            | server | 4.0.0   |
+|            | server | 3.0.1   |
 
 ## Values
 

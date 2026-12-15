@@ -19,8 +19,7 @@ helm repo add woodpecker https://woodpecker-ci.org/
 helm install woodpecker woodpecker/woodpecker
 ```
 
-**Note**: The `woodpecker/woodpecker` chart contains both the server and the agent.
-If you want to install only the server or agent you can use the [`woodpecker/server`](./charts/server/README.md) or [`woodpecker/agent`](./charts/server/README.md) charts respectively.
+**Note**: The `woodpecker` chart contains both the server and the agent. Enable or disable each component with the `server.enabled` and `agent.enabled` values.
 
 ### Backend Configuration
 
@@ -43,15 +42,6 @@ resource "helm_release" "woodpecker" {
 ```
 
 ## Upgrading
-
-<details>
-
-<summary>To 4.0.0</summary>
-
-- Rename `server.probes.liveness` to `server.livenessProbe` and `server.probes.readiness` to `server.readinessProbe`.
-- Probes are now opt-in and off by default; provide the full probe spec (e.g. `httpGet`, `periodSeconds`, `failureThreshold`).
-
-</details>
 
 <details>
 

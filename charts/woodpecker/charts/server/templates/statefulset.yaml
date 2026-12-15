@@ -1,5 +1,5 @@
 {{- if .Values.probes }}
-{{- fail "The 'probes' key was removed in server chart 4.0.0; use 'livenessProbe' and 'readinessProbe' instead." }}
+{{- fail "The 'probes' key was removed in server chart. Use 'livenessProbe' and 'readinessProbe' instead." }}
 {{- end }}
 apiVersion: apps/v1
 kind: StatefulSet

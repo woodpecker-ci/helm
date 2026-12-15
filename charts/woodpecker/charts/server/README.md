@@ -1,6 +1,6 @@
 # server
 
-![Version: 4.0.0](https://img.shields.io/badge/Version-4.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.21.0](https://img.shields.io/badge/AppVersion-3.21.0-informational?style=flat-square)
+![Version: 3.0.1](https://img.shields.io/badge/Version-3.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.21.0](https://img.shields.io/badge/AppVersion-3.21.0-informational?style=flat-square)
 
 A Helm chart for the Woodpecker server
 
@@ -21,15 +21,6 @@ In the following scenarios, you need to take additional action:
 - if you deploy multiple agents (with a different config), you need to create an additional agent secret
 
 ## Upgrading
-
-<details>
-
-<summary>To 4.0.0</summary>
-
-- Rename `probes.liveness` to `livenessProbe` and `probes.readiness` to `readinessProbe`.
-- Probes are now opt-in and off by default; provide the full probe spec (e.g. `httpGet`, `periodSeconds`, `failureThreshold`).
-
-</details>
 
 <details>
 
