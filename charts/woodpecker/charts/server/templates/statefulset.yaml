@@ -1,3 +1,6 @@
+{{- if .Values.probes }}
+{{- fail "The 'probes' key was removed in server chart. Use 'livenessProbe' and 'readinessProbe' instead." }}
+{{- end }}
 apiVersion: apps/v1
 kind: StatefulSet
 metadata:
@@ -70,30 +73,14 @@ spec:
               containerPort: {{ .Values.metrics.port }}
               protocol: TCP
             {{- end }}
+          {{- with .Values.livenessProbe }}
           livenessProbe:
-            httpGet:
-              path: /healthz
-              port: 8000
-            {{- if .Values.probes }}
-            {{- with .Values.probes.liveness }}
-            timeoutSeconds: {{ .timeoutSeconds | default 10 }}
-            periodSeconds: {{ .periodSeconds | default 10 }}
-            successThreshold: {{ .successThreshold | default 1 }}
-            failureThreshold: {{ .failureThreshold | default 3 }}
-            {{- end }}
-            {{- end }}
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          {{- with .Values.readinessProbe }}
           readinessProbe:
-            httpGet:
-              path: /healthz
-              port: 8000
-            {{- if .Values.probes }}
-            {{- with .Values.probes.readiness }}
-            timeoutSeconds: {{ .timeoutSeconds | default 10 }}
-            periodSeconds: {{ .periodSeconds | default 10 }}
-            successThreshold: {{ .successThreshold | default 1 }}
-            failureThreshold: {{ .failureThreshold | default 3 }}
-            {{- end }}
-            {{- end }}
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
           resources:
             {{- toYaml .Values.resources | nindent 12 }}
           volumeMounts:
