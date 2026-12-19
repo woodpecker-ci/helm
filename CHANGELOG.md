@@ -1,9 +1,10 @@
 # Changelog
 
-## [3.7.9](https://github.com/woodpecker-ci/helm/releases/tag/3.7.9) - 2026-12-12
+## [3.7.9](https://github.com/woodpecker-ci/helm/releases/tag/3.7.9) - 2026-12-19
 
 ### 📦️ Dependency
 
+- Update docker.io/jauderho/prettier Docker tag to v3.10.3 [[#595](https://github.com/woodpecker-ci/helm/pull/595)]
 - Update docker.io/woodpeckerci/plugin-ready-release-go Docker tag to v4.2.0 [[#591](https://github.com/woodpecker-ci/helm/pull/591)]
 - Update docker.io/alpine/helm Docker tag to v4.3.3 [[#590](https://github.com/woodpecker-ci/helm/pull/590)]
 - Update docker.io/jnorwood/helm-docs Docker tag to v1.15.1 [[#588](https://github.com/woodpecker-ci/helm/pull/588)]
