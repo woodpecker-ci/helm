@@ -4,6 +4,7 @@
 
 ### 📦️ Dependency
 
+- Update docker.io/jnorwood/helm-docs Docker tag to v1.16.1 [[#597](https://github.com/woodpecker-ci/helm/pull/597)]
 - Update docker.io/davidanson/markdownlint-cli2 Docker tag to v0.25.0 [[#596](https://github.com/woodpecker-ci/helm/pull/596)]
 - Update docker.io/jauderho/prettier Docker tag to v3.10.3 [[#595](https://github.com/woodpecker-ci/helm/pull/595)]
 - Update docker.io/woodpeckerci/plugin-ready-release-go Docker tag to v4.2.0 [[#591](https://github.com/woodpecker-ci/helm/pull/591)]
