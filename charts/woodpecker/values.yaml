@@ -141,10 +141,9 @@ agent:
     #   cpu: 100m
     #   memory: 128Mi
 
-  # -- Liveness probe for the agent container. Off by default. The agent serves `/healthz` on
-  # the `http` port (3000, `WOODPECKER_HEALTHCHECK_ADDR`). It only reports unhealthy when a running
-  # workflow has exceeded its timeout by more than one hour. It does not check the connection to
-  # the server, so a server outage does not fail the probe.
+  # -- Agent liveness probe (off by default). The agent serves `/healthz` on the `http` port
+  # (3000, `WOODPECKER_HEALTHCHECK_ADDR`). It fails if a running workflow exceeds its timeout
+  # by more than one hour. It does not check the connection to the server.
   livenessProbe:
     {}
     # httpGet:
@@ -371,27 +370,18 @@ server:
   #     matchLabels:
   #       "app.kubernetes.io/name": woodpecker-server
 
-  # -- Configure probe options for container health checking
-  probes:
-    # -- Configure liveness probe options
-    liveness:
-      # -- Number of seconds after which the probe times out (default: 10)
-      timeoutSeconds: 10
-      # -- How often (in seconds) to perform the probe (default: 10)
-      periodSeconds: 10
-      # -- Minimum consecutive successes for the probe to be considered successful after having failed (default: 1)
-      successThreshold: 1
-      # -- When a probe fails, Kubernetes will try failureThreshold times before giving up (default: 3)
-      failureThreshold: 3
-    # -- Configure readiness probe options
-    readiness:
-      # -- Number of seconds after which the probe times out (default: 10)
-      timeoutSeconds: 10
-      # -- How often (in seconds) to perform the probe (default: 10)
-      periodSeconds: 10
-      # -- Minimum consecutive successes for the probe to be considered successful after having failed (default: 1)
-      successThreshold: 1
-      # -- When a probe fails, Kubernetes will try failureThreshold times before giving up (default: 3)
-      failureThreshold: 3
+  # -- Liveness probe for the server container. Off by default. The server serves `/healthz` on
+  # the `http` port (8000), which fails once the server is unhealthy.
+  livenessProbe:
+    {}
+    # httpGet:
+    #   path: /healthz
+    #   port: http
+    # initialDelaySeconds: 10
+    # periodSeconds: 10
+    # failureThreshold: 3
+
+  # -- Readiness probe for the server container. Off by default; same endpoint as `livenessProbe`.
+  readinessProbe: {}
 # -- Allow adding additional custom kubernets objects
 additionalObjects: []
