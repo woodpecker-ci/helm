@@ -19,8 +19,7 @@ helm repo add woodpecker https://woodpecker-ci.org/
 helm install woodpecker woodpecker/woodpecker
 ```
 
-**Note**: The `woodpecker/woodpecker` chart contains both the server and the agent.
-If you want to install only the server or agent you can use the [`woodpecker/server`](./charts/server/README.md) or [`woodpecker/agent`](./charts/server/README.md) charts respectively.
+**Note**: The `woodpecker` chart contains both the server and the agent. Enable or disable each component with the `server.enabled` and `agent.enabled` values.
 
 ### Backend Configuration
 
