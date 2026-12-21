@@ -1,6 +1,10 @@
 # Changelog
 
-## [3.7.9](https://github.com/woodpecker-ci/helm/releases/tag/3.7.9) - 2026-12-19
+## [4.0.0](https://github.com/woodpecker-ci/helm/releases/tag/4.0.0) - 2026-12-21
+
+### 💥 Breaking changes
+
+- Refactor server probes to use standard Kubernetes format [[#592](https://github.com/woodpecker-ci/helm/pull/592)]
 
 ### 📦️ Dependency
 
