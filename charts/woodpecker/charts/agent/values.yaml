@@ -188,9 +188,9 @@ resources:
   #   cpu: 100m
   #   memory: 128Mi
 
-# -- Liveness probe for the agent container. Off by default. The agent serves `/healthz` on
-# the `http` port (3000, `WOODPECKER_HEALTHCHECK_ADDR`), which fails once the agent has lost
-# contact with the server.
+# -- Agent liveness probe (off by default). The agent serves `/healthz` on the `http` port
+# (3000, `WOODPECKER_HEALTHCHECK_ADDR`). It fails if a running workflow exceeds its timeout
+# by more than one hour. It does not check the connection to the server.
 livenessProbe:
   {}
   # httpGet:
