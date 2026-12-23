@@ -1,6 +1,6 @@
 # Changelog
 
-## [4.0.0](https://github.com/woodpecker-ci/helm/releases/tag/4.0.0) - 2026-12-21
+## [4.0.0](https://github.com/woodpecker-ci/helm/releases/tag/4.0.0) - 2026-12-23
 
 ### 💥 Breaking changes
 
@@ -24,6 +24,7 @@
 
 ### Misc
 
+- Document what the agent /healthz probe checks [[#594](https://github.com/woodpecker-ci/helm/pull/594)]
 - Add optional liveness and readiness probes to the agent chart [[#571](https://github.com/woodpecker-ci/helm/pull/571)]
 - Add pod labels and StatefulSet labels/annotations to the agent chart [[#570](https://github.com/woodpecker-ci/helm/pull/570)]
 
