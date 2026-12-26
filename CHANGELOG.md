@@ -1,6 +1,6 @@
 # Changelog
 
-## [4.0.0](https://github.com/woodpecker-ci/helm/releases/tag/4.0.0) - 2026-12-23
+## [4.0.0](https://github.com/woodpecker-ci/helm/releases/tag/4.0.0) - 2026-12-26
 
 ### 💥 Breaking changes
 
@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update docker.io/appleboy/drone-git-push Docker tag to v1.2.7 [[#599](https://github.com/woodpecker-ci/helm/pull/599)]
 - Update pre-commit non-major [[#598](https://github.com/woodpecker-ci/helm/pull/598)]
 - Update docker.io/jnorwood/helm-docs Docker tag to v1.16.1 [[#597](https://github.com/woodpecker-ci/helm/pull/597)]
 - Update docker.io/davidanson/markdownlint-cli2 Docker tag to v0.25.0 [[#596](https://github.com/woodpecker-ci/helm/pull/596)]
