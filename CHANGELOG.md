@@ -1,5 +1,34 @@
 # Changelog
 
+## [4.0.0](https://github.com/woodpecker-ci/helm/releases/tag/4.0.0) - 2026-12-26
+
+### 💥 Breaking changes
+
+- Refactor server probes to use standard Kubernetes format [[#592](https://github.com/woodpecker-ci/helm/pull/592)]
+
+### 📦️ Dependency
+
+- Update docker.io/appleboy/drone-git-push Docker tag to v1.2.7 [[#599](https://github.com/woodpecker-ci/helm/pull/599)]
+- Update pre-commit non-major [[#598](https://github.com/woodpecker-ci/helm/pull/598)]
+- Update docker.io/jnorwood/helm-docs Docker tag to v1.16.1 [[#597](https://github.com/woodpecker-ci/helm/pull/597)]
+- Update docker.io/davidanson/markdownlint-cli2 Docker tag to v0.25.0 [[#596](https://github.com/woodpecker-ci/helm/pull/596)]
+- Update docker.io/jauderho/prettier Docker tag to v3.10.3 [[#595](https://github.com/woodpecker-ci/helm/pull/595)]
+- Update docker.io/woodpeckerci/plugin-ready-release-go Docker tag to v4.2.0 [[#591](https://github.com/woodpecker-ci/helm/pull/591)]
+- Update docker.io/alpine/helm Docker tag to v4.3.3 [[#590](https://github.com/woodpecker-ci/helm/pull/590)]
+- Update docker.io/jnorwood/helm-docs Docker tag to v1.15.1 [[#588](https://github.com/woodpecker-ci/helm/pull/588)]
+- Update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#587](https://github.com/woodpecker-ci/helm/pull/587)]
+- Update docker.io/woodpeckerci/plugin-ready-release-go Docker tag to v4.1.5 [[#586](https://github.com/woodpecker-ci/helm/pull/586)]
+- Update docker.io/pipelinecomponents/yamllint Docker tag to v0.35.31 [[#585](https://github.com/woodpecker-ci/helm/pull/585)]
+- Update docker.io/jauderho/prettier Docker tag to v3.10.2 [[#584](https://github.com/woodpecker-ci/helm/pull/584)]
+- Update docker.io/pipelinecomponents/yamllint Docker tag to v0.35.30 [[#583](https://github.com/woodpecker-ci/helm/pull/583)]
+- Update dependency helm-unittest/helm-unittest to v1.3.0 [[#581](https://github.com/woodpecker-ci/helm/pull/581)]
+
+### Misc
+
+- Document what the agent /healthz probe checks [[#594](https://github.com/woodpecker-ci/helm/pull/594)]
+- Add optional liveness and readiness probes to the agent chart [[#571](https://github.com/woodpecker-ci/helm/pull/571)]
+- Add pod labels and StatefulSet labels/annotations to the agent chart [[#570](https://github.com/woodpecker-ci/helm/pull/570)]
+
 ## [3.7.8](https://github.com/woodpecker-ci/helm/releases/tag/3.7.8) - 2026-11-26
 
 ### 📦️ Dependency
